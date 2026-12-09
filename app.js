@@ -12,6 +12,12 @@
     id: 'Unduh APK Android Metabolic Reset. Turun berat lewat puasa, urutan makan, ritme sirkadian, dan lab — bukan hitung kalori.'
   };
 
+  if (/(FBAN|FBAV|Instagram|Line|WhatsApp|Twitter)/i.test(navigator.userAgent)) {
+    document.querySelectorAll('[data-inapp-note]').forEach(function (el) {
+      el.hidden = false;
+    });
+  }
+
   function apply(lang, persist) {
     if (lang !== 'en' && lang !== 'id') lang = 'en';
     root.dataset.lang = lang;

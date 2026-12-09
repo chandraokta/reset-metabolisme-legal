@@ -319,6 +319,9 @@ html[data-lang="en"] .lang-id { display: none !important; }
   letter-spacing: -0.045em;
 }
 .hero h1 em { color: var(--leaf); font-style: normal; }
+.inapp-note { margin: 0 0 12px; padding: 10px 12px; border-radius: 12px; background: #fef3c7; color: #78350f; font-size: 11.5px; line-height: 1.55; }
+.download-mirror { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 10px 0 0; color: #9fc7b8; font-size: 10.5px; }
+.download-mirror a { color: #e6f6ee; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
 .download-meta { margin: 0; color: var(--muted); font-size: 11.5px; }
 .download-meta a { color: var(--leaf); font-weight: 700; }
 .lede { max-width: 560px; color: #345348; font-size: clamp(15.5px, 1.9vw, 18px); }
