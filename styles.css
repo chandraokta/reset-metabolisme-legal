@@ -529,6 +529,7 @@ html[data-lang="en"] .lang-id { display: none !important; }
   .feature-grid { grid-template-columns: 1fr; }
   .landing-header { flex-direction: row; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
   .header-actions { flex-wrap: wrap; justify-content: flex-end; }
+  .landing-header .header-actions .button { display: none; }
   .hero h1 { font-size: clamp(32px, 10.2vw, 42px); overflow-wrap: break-word; }
   .hero-copy, .lede { max-width: 100%; }
   .header-actions { margin-left: auto; }
