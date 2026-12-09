@@ -319,6 +319,8 @@ html[data-lang="en"] .lang-id { display: none !important; }
   letter-spacing: -0.045em;
 }
 .hero h1 em { color: var(--leaf); font-style: normal; }
+.download-meta { margin: 0; color: var(--muted); font-size: 11.5px; }
+.download-meta a { color: var(--leaf); font-weight: 700; }
 .lede { max-width: 560px; color: #345348; font-size: clamp(15.5px, 1.9vw, 18px); }
 .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 24px 0 18px; }
 .trust { display: flex; flex-wrap: wrap; gap: 7px; margin: 0; padding: 0; list-style: none; }
@@ -497,6 +499,20 @@ html[data-lang="en"] .lang-id { display: none !important; }
 .button.outline-light { border: 1px solid rgba(255, 255, 255, 0.28); color: #fff; background: transparent; }
 .cta-art { display: flex; flex-direction: column; align-items: center; gap: 10px; margin: 0 auto; }
 .cta-art img { width: 110px; height: 110px; border-radius: 24px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28); }
+.download-facts { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 14px; }
+.download-facts span {
+  padding: 5px 9px; border: 1px solid rgba(255, 255, 255, 0.2); border-radius: 999px;
+  color: #cfe9de; font-size: 10.5px;
+}
+.install-steps { margin: 0 0 12px 18px; color: #cfe9de; font-size: 12.5px; }
+.install-steps li { margin: 4px 0; }
+.download-hint { max-width: 620px; color: #9fc7b8; font-size: 11px; }
+.sha { margin-top: 10px; color: #cfe9de; font-size: 11px; }
+.sha summary { cursor: pointer; font-weight: 700; }
+.sha code {
+  display: block; margin-top: 6px; padding: 8px 10px; border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08); color: #e6f6ee; font-size: 10px; word-break: break-all;
+}
 .cta-art span {
   padding: 4px 9px; border: 1px solid rgba(255, 255, 255, 0.25);
   border-radius: 999px; font-size: 10px; font-weight: 700; color: #cfe9de;

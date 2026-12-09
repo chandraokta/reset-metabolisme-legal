@@ -4,12 +4,12 @@
   var metaDescription = document.querySelector('meta[name="description"]');
 
   var titles = {
-    en: 'Reset Metabolisme — metabolic health, not calorie counting',
-    id: 'Reset Metabolisme — kesehatan metabolik, bukan hitung kalori'
+    en: 'Reset Metabolisme — Android APK & metabolic health',
+    id: 'Reset Metabolisme — APK Android & kesehatan metabolik'
   };
   var descriptions = {
-    en: 'A calm, mobile-first companion for fasting, food order, circadian rhythm, labs, and the hard moments. English and Bahasa Indonesia. Android app launching soon.',
-    id: 'Pendamping metabolik yang tenang untuk puasa, urutan makan, ritme sirkadian, lab, dan momen sulit. Inggris dan Indonesia. Aplikasi Android segera hadir.'
+    en: 'Download the Reset Metabolisme Android APK. Fasting, food order, circadian rhythm, labs, and the hard moments. English and Bahasa Indonesia. Google Play coming later.',
+    id: 'Unduh APK Android Reset Metabolisme. Puasa, urutan makan, ritme sirkadian, lab, dan momen sulit. Inggris dan Indonesia. Google Play menyusul.'
   };
 
   function apply(lang, persist) {
