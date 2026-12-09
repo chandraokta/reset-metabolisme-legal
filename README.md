@@ -1,11 +1,12 @@
-# Reset Metabolisme — Legal Pages
+# Reset Metabolisme — Website
 
-Public privacy policy, Terms of Use, and medical disclaimer for **Reset Metabolisme**.
+Product landing page, screenshots, privacy policy, Terms of Use, and medical disclaimer for **Reset Metabolisme**, an educational metabolic wellness Android app.
 
-- Privacy: /privacy.html
-- Terms: /terms.html
-- Medical disclaimer: /medical-disclaimer.html
+- Product page: https://chandraokta.github.io/reset-metabolisme-legal/
+- Privacy: https://chandraokta.github.io/reset-metabolisme-legal/privacy.html
+- Terms: https://chandraokta.github.io/reset-metabolisme-legal/terms.html
+- Medical disclaimer: https://chandraokta.github.io/reset-metabolisme-legal/medical-disclaimer.html
 
-Source of truth: `docs/launch/` in the private app repository. These pages are generated from Markdown by `tools/build-legal.mjs`.
+The app source is private. This repository contains only the public website and legal pages.
 
-The app is educational material, not a medical device.
+Reset Metabolisme is educational material, not a medical device.
