@@ -1,6 +1,6 @@
-# Reset Metabolisme — Website
+# Metabolic Reset: Weight Loss — Website
 
-Product landing page, screenshots, privacy policy, Terms of Use, and medical disclaimer for **Reset Metabolisme**, an educational metabolic wellness Android app.
+Product landing page, screenshots, privacy policy, Terms of Use, and medical disclaimer for **Metabolic Reset: Weight Loss** — weight loss through metabolic reset.
 
 - Product page: https://chandraokta.github.io/reset-metabolisme-legal/
 - Privacy: https://chandraokta.github.io/reset-metabolisme-legal/privacy.html
@@ -9,4 +9,4 @@ Product landing page, screenshots, privacy policy, Terms of Use, and medical dis
 
 The app source is private. This repository contains only the public website and legal pages.
 
-Reset Metabolisme is educational material, not a medical device.
+Metabolic Reset is educational material, not a medical device.
