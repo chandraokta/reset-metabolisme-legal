@@ -454,6 +454,36 @@ html[data-lang="en"] .lang-id { display: none !important; }
   color: var(--leaf); font-weight: 800;
 }
 
+
+.prayer-section {
+  background:
+    radial-gradient(700px 420px at 92% 10%, rgba(36, 120, 94, 0.42), transparent 68%),
+    #07110d;
+}
+.prayer-section .kicker { color: #8fd9bf; }
+.prayer-section h2 { color: #fff; }
+.prayer-section .section-lede { color: #b9d8cd; }
+.prayer-section .check-list li { color: #d6ece3; }
+.prayer-section .check-list li::before { color: #8fd9bf; }
+.prayer-section .fine-print { margin: 16px 0 0; color: #84aa9b; font-size: 11px; line-height: 1.6; }
+.prayer-mock {
+  width: min(350px, 92%); margin: 0 auto; padding: 18px;
+  border-radius: 26px; background: #fff; color: #10251d; text-align: left;
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.38);
+}
+.prayer-mock-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; color: #6b8378; font-size: 9px; font-weight: 800; letter-spacing: 0.14em; }
+.prayer-mock-next { margin-top: 12px; padding: 12px; border-radius: 16px; background: #ecf8f2; display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.prayer-mock-next small { color: #0d7a5d; font-size: 8px; font-weight: 800; letter-spacing: 0.14em; }
+.prayer-mock-next strong { font-size: 15px; letter-spacing: -0.02em; }
+.prayer-row { display: flex; align-items: center; justify-content: space-between; padding: 9px 2px; border-bottom: 1px solid #edf2ee; font-size: 12px; color: #4a655a; }
+.prayer-row b { color: #10251d; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.prayer-row-maghrib { color: #0d7a5d; font-weight: 800; }
+.prayer-row-maghrib b { color: #0d7a5d; }
+.prayer-mock-iftar { margin-top: 12px; padding: 12px; border-radius: 16px; background: #f2cc76; color: #10251d; display: flex; align-items: flex-end; justify-content: space-between; gap: 8px; }
+.prayer-mock-iftar small { display: block; font-size: 8px; font-weight: 800; letter-spacing: 0.14em; }
+.prayer-mock-iftar strong { display: block; margin-top: 2px; font-size: 24px; line-height: 1; letter-spacing: -0.04em; }
+.prayer-mock-iftar span { font-size: 9px; font-weight: 800; }
+
 .privacy-band {
   display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 42px; align-items: center;
 }
