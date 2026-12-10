@@ -458,6 +458,25 @@ html[data-lang="en"] .lang-id { display: none !important; }
 }
 
 
+.menu-band {
+  display: grid; grid-template-columns: 1fr 0.72fr; gap: 42px; align-items: center;
+  background: #f4faf6;
+}
+.menu-pills { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; }
+.menu-pills span {
+  padding: 7px 11px; border-radius: 999px; background: #fff; border: 1px solid #dbe9e0;
+  color: #345348; font-size: 11px; font-weight: 600;
+}
+.menu-band-card {
+  padding: 26px; border-radius: 28px; background: #07110d; color: #fff;
+  box-shadow: 0 26px 60px rgba(5, 57, 44, 0.25);
+}
+.menu-band-label { margin: 0; color: #8fd9bf; font-size: 9px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; }
+.menu-band-card h3 { margin: 8px 0 0; font-size: 24px; letter-spacing: -0.03em; }
+.menu-band-card p { margin: 8px 0 0; color: #b9d8cd; font-size: 12.5px; line-height: 1.6; }
+.menu-band-card ul { margin: 16px 0 0; padding: 0; list-style: none; }
+.menu-band-card li { position: relative; padding-left: 16px; margin: 6px 0; color: #d6ece3; font-size: 11.5px; }
+.menu-band-card li::before { content: "·"; position: absolute; left: 2px; color: #8fd9bf; font-weight: 900; }
 .prayer-section {
   background:
     radial-gradient(700px 420px at 92% 10%, rgba(36, 120, 94, 0.42), transparent 68%),
@@ -565,7 +584,7 @@ html[data-lang="en"] .lang-id { display: none !important; }
   .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero { grid-template-columns: 1fr; gap: 10px; }
   .hero-art { min-height: 470px; margin-top: 6px; }
-  .day-section, .widget-section, .privacy-band, .cta-band { grid-template-columns: 1fr; }
+  .day-section, .widget-section, .menu-band, .privacy-band, .cta-band { grid-template-columns: 1fr; }
   .widget-copy, .widget-art, .cta-art { margin: 0; }
   .cta-art { display: none; }
   .screen-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
